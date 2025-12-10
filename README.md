@@ -50,12 +50,7 @@ Spotify-clone/
 - A formatter (Prettier) to keep HTML/CSS tidy
 
 ## Deployment
-- GitHub Pages
-  1. Push the repository to GitHub
-  2. In the repo settings → Pages → Deploy from branch → `master` (root)
-  3. Open the published URL
-- Netlify
-  - Drag & drop the folder to app.netlify.com (build not required)
+I have deployed my project in the Vercel site which is user friendly 
 
 ## Screenshots
 You can add screenshots/gifs of the UI here (e.g., `images/screenshot-1.png`).
